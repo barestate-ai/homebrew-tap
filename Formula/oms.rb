@@ -1,8 +1,8 @@
 class Oms < Formula
   desc "Solana coding harness for your terminal"
   homepage "https://github.com/barestate-ai/oms"
-  url "https://registry.npmjs.org/@barestate/oms/-/oms-0.1.7.tgz"
-  sha256 "e69e5bbda3616ae4ef634e50a927066176a1dbdca078a9ab0c0ed433c087a037"
+  url "https://registry.npmjs.org/@barestate/oms/-/oms-0.1.8.tgz"
+  sha256 "f90d0e051293eb5ea2044a1f95fa55cfafaa9ee46a4616a5f1cb0a0c0d3a6f92"
   license "MIT"
 
   depends_on "git"

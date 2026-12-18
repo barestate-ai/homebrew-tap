@@ -1,6 +1,6 @@
 # Barestate Homebrew tap
 
-Builds Barestate from source on your Mac. Needs read access to the barestate-ai repositories.
+Builds Barestate from source on macOS. Needs read access to the barestate-ai repositories.
 
 ```sh
 gh auth login && gh auth setup-git
